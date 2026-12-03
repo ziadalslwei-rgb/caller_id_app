@@ -1,0 +1,18 @@
+name: caller_id_app
+description: Caller identity and social lookup app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  permission_handler: ^11.3.0
+  flutter_contacts: ^1.1.7
+  url_launcher: ^6.2.5
+
+flutter:
+  uses-material-design: true
